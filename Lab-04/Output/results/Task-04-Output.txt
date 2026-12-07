@@ -1,0 +1,9 @@
+> python exercise6_accept_vs_dismiss.py
+
+After ACCEPT  -> You selected Ok
+After DISMISS -> You selected Cancel
+
+--- Comparison ---
+Accept  : You selected Ok
+Dismiss : You selected Cancel
+Different responses: True

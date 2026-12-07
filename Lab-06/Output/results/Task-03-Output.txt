@@ -1,0 +1,23 @@
+> python Exercise-Screenshot-on-Test-Failure.py
+
+test_1_title_passes (__main__.ScreenshotOnFailureTest.test_1_title_passes) ... ok
+test_2_title_fails_on_purpose (__main__.ScreenshotOnFailureTest.test_2_title_fails_on_purpose) ... 
+Test failed -> screenshot saved: task-03-failure-test_2_title_fails_on_purpose-20261207-154212.png
+FAIL
+
+======================================================================
+FAIL: test_2_title_fails_on_purpose (__main__.ScreenshotOnFailureTest.test_2_title_fails_on_purpose)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\dev\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\Exercise-Screenshot-on-Test-Failure.py", line 36, in test_2_title_fails_on_purpose
+    self.check("Java" in self.driver.title, "Title should contain 'Java' (intentional failure)")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\Exercise-Screenshot-on-Test-Failure.py", line 21, in check
+    self.assertTrue(condition, message)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Title should contain 'Java' (intentional failure)
+
+----------------------------------------------------------------------
+Ran 2 tests in 19.894s
+
+FAILED (failures=1)

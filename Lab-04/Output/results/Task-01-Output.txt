@@ -1,0 +1,5 @@
+> python exercise3_all_alerts.py
+
+Simple alert message: You clicked a button
+Confirm dialog message: Do you confirm action?
+Prompt dialog message: Please enter your name

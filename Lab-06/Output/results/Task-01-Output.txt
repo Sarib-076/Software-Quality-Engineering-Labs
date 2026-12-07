@@ -1,0 +1,5 @@
+> python Exercise-Screenshots-of-Three-Websites.py
+
+Saved screenshot of 'Wikipedia' -> task-01-wikipedia.png
+Saved screenshot of 'Welcome to Python.org' -> task-01-python.png
+Saved screenshot of 'Selenium' -> task-01-selenium.png

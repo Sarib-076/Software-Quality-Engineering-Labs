@@ -1,0 +1,10 @@
+> python Ex-Three-Website-Navigation.py
+
+Title of Website 1:  Wikipedia
+https://www.wikipedia.org/
+Title of Website 2:  YouTube
+https://www.youtube.com/
+Title of Website 3:  OpenAI | Research & Deployment
+https://openai.com/
+The Title after 2 times navigating back:  Wikipedia
+The Title after 1 time navigating forward:  YouTube

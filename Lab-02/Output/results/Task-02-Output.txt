@@ -1,0 +1,5 @@
+> python Exercise-Locate-a-Username-Field.py
+
+Found by CSS_SELECTOR: <input> id=username
+Found by NAME: <input> id=username
+Found by ID: <input> id=username

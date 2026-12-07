@@ -1,0 +1,8 @@
+> python Exercise-Registration-Form-Basics.py
+
+First name : Sarib
+Last name  : Farooqui
+Email      : abc.def@example.com
+Gender Male selected: True
+Mobile     : 0300123456
+All entered values verified.

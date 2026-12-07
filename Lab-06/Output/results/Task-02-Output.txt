@@ -1,0 +1,4 @@
+> python Exercise-Header-Element-Screenshot.py
+
+Header size: 1337x64 px
+Saved header screenshot -> task-02-header.png

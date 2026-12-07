@@ -1,0 +1,4 @@
+> python Ex-Refresh-Verification.py
+
+Title before refreshing:  YouTube
+Title after refreshing:  YouTube

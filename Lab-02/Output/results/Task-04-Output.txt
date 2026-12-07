@@ -1,0 +1,4 @@
+> python Exercise-Locate-a-Table-Cell-with-XPath.py
+
+XPath used: //table[@id='table1']/tbody/tr[3]/td[2]
+Cell text: Jason

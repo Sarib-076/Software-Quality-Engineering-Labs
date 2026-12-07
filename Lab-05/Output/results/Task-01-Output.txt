@@ -1,0 +1,9 @@
+> python Exercise-Explicit-Wait-Dynamic-Buttons.py
+
+[5.6s] 'Will enable 5 seconds' is clickable -> enabled = True
+        clicked it
+[5.9s] 'Color Change' button changed colour -> class = mt-4 text-danger btn btn-primary
+        clicked it
+[6.1s] 'Visible After 5 Seconds' is visible -> displayed = True
+        clicked it
+All three dynamic buttons were waited for and clicked.

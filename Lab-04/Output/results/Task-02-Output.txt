@@ -1,0 +1,5 @@
+> python exercise4_confirm_result.py
+
+Alert message: Do you confirm action?
+Result text: You selected Cancel
+PASS: Result shows Cancel was selected

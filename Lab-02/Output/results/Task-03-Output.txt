@@ -1,0 +1,7 @@
+> python Exercise-Find-Text-Inputs-with-CSS-Selector.py
+
+Number of text inputs on 'Web form': 4
+1. name = my-text
+2. name = my-disabled
+3. name = my-readonly
+4. name = my-date

@@ -1,0 +1,4 @@
+> python Ex-Browser-History.py
+
+Title of the current page:  Wikipedia
+Title of the current page:  YouTube

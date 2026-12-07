@@ -1,0 +1,6 @@
+> python Exercise-Checkbox-State-Verification.py
+
+Initial state      : False
+After first click  : True
+After second click : False
+Checkbox toggled and returned to its original state.

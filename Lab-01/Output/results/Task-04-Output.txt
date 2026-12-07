@@ -1,0 +1,7 @@
+> python Ex-Complete-Navigation-Test.py
+
+Title of the Website:  Wikipedia
+https://www.wikipedia.org/
+The Title after navigating back:  
+The Title after navigating forward:  Wikipedia
+Title of the Website again after refreshing:  Wikipedia

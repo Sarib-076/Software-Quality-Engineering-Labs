@@ -1,0 +1,9 @@
+> python Exercise-Implicit-vs-Explicit-Wait.py
+
+Implicit wait: found 'Hello World!' in 5.07s
+Explicit wait: found 'Hello World!' in 5.25s
+
+Timeout set for both: 10s
+Implicit wait took  : 5.07s
+Explicit wait took  : 5.25s
+Difference          : 0.19s

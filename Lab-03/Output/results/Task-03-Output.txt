@@ -1,0 +1,12 @@
+> python Exercise-Radio-Button-Selection.py
+
+Gender options found: 3
+After selecting Male:
+  Male    selected = True
+  Female  selected = False
+  Other   selected = False
+After selecting Female:
+  Male    selected = False
+  Female  selected = True
+  Other   selected = False
+Options selected in the group: 1

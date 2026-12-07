@@ -1,0 +1,5 @@
+> python exercise5_prompt_name.py
+
+Prompt message: Please enter your name
+Result text: You entered Sarib
+PASS: Response contains the entered name

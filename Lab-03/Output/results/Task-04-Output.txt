@@ -1,0 +1,6 @@
+> python Exercise-Dropdown-Selection.py
+
+Options: ['Open this select menu', 'One', 'Two', 'Three']
+By visible text 'Two' -> Two
+By index 3        -> Three
+By value '1'      -> One
